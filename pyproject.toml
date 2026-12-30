@@ -1,0 +1,37 @@
+[project]
+name = "complaintlens"
+version = "1.0.0"
+description = "Turns customer complaints into structured, searchable, prioritised information (NLP semester project)"
+readme = "README.md"
+requires-python = "==3.12.*"
+authors = [{ name = "Mohamed Aziz Mansour" }, { name = "Rimel Zouari" }]
+dependencies = [
+    "numpy", "pandas", "scipy", "scikit-learn", "joblib",
+    "torch", "transformers>=5", "sentencepiece",
+    "py3langid",
+    "fastapi", "uvicorn",
+]
+
+[dependency-groups]
+dev = ["pytest", "httpx", "ruff"]
+docs = ["markdown", "pygments", "pymupdf", "matplotlib"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["docs"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

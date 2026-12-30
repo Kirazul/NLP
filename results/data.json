@@ -1,0 +1,83 @@
+{
+  "seed": 42,
+  "steps": {
+    "rows in the CFPB export": 1038383,
+    "with a written text": 34351,
+    "at least 8 words": 34343,
+    "copies removed": 30787,
+    "near-copies of training texts removed from val/test": 30610
+  },
+  "dates": [
+    "2026-01-01",
+    "2026-02-28"
+  ],
+  "split": {
+    "train": 22539,
+    "test": 6025,
+    "val": 2046
+  },
+  "words": {
+    "median": 178.0,
+    "p95": 554.0,
+    "max": 4695
+  },
+  "companies": 1499,
+  "issues": 85,
+  "categories": {
+    "Bank account": {
+      "test": 1134,
+      "train": 4231,
+      "val": 388
+    },
+    "Credit card": {
+      "test": 1147,
+      "train": 4159,
+      "val": 400
+    },
+    "Credit report": {
+      "test": 106,
+      "train": 560,
+      "val": 59
+    },
+    "Debt collection": {
+      "test": 1796,
+      "train": 6462,
+      "val": 547
+    },
+    "Debt management": {
+      "test": 63,
+      "train": 234,
+      "val": 18
+    },
+    "Money transfer": {
+      "test": 544,
+      "train": 1961,
+      "val": 209
+    },
+    "Mortgage": {
+      "test": 420,
+      "train": 1547,
+      "val": 139
+    },
+    "Personal loan": {
+      "test": 233,
+      "train": 899,
+      "val": 70
+    },
+    "Prepaid card": {
+      "test": 75,
+      "train": 361,
+      "val": 31
+    },
+    "Student loan": {
+      "test": 235,
+      "train": 838,
+      "val": 75
+    },
+    "Vehicle loan": {
+      "test": 272,
+      "train": 1287,
+      "val": 110
+    }
+  }
+}

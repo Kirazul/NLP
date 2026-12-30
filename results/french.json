@@ -1,0 +1,124 @@
+{
+  "complaints": 500,
+  "translator": "Helsinki-NLP/opus-mt-en-fr",
+  "validation": {
+    "B1, english": {
+      "accuracy": 0.758,
+      "macro_f1": 0.6787,
+      "macro_f1_95": [
+        0.6288,
+        0.7202
+      ]
+    },
+    "E5, english": {
+      "accuracy": 0.726,
+      "macro_f1": 0.6188,
+      "macro_f1_95": [
+        0.5661,
+        0.6607
+      ]
+    },
+    "B1+E5, english": {
+      "accuracy": 0.784,
+      "macro_f1": 0.7023,
+      "macro_f1_95": [
+        0.6502,
+        0.7423
+      ]
+    },
+    "gain of B1+E5 over E5, english, 95": [
+      0.0529,
+      0.1236
+    ],
+    "B1, french": {
+      "accuracy": 0.434,
+      "macro_f1": 0.3302,
+      "macro_f1_95": [
+        0.28,
+        0.37
+      ]
+    },
+    "E5, french": {
+      "accuracy": 0.59,
+      "macro_f1": 0.4817,
+      "macro_f1_95": [
+        0.4216,
+        0.5259
+      ]
+    },
+    "B1+E5, french": {
+      "accuracy": 0.62,
+      "macro_f1": 0.501,
+      "macro_f1_95": [
+        0.4405,
+        0.5457
+      ]
+    },
+    "gain of B1+E5 over E5, french, 95": [
+      -0.0042,
+      0.0424
+    ]
+  },
+  "same_texts_in_both_languages": {
+    "B1, english": {
+      "accuracy": 0.8,
+      "macro_f1": 0.7,
+      "macro_f1_95": [
+        0.6156,
+        0.7531
+      ]
+    },
+    "E5, english": {
+      "accuracy": 0.78,
+      "macro_f1": 0.6499,
+      "macro_f1_95": [
+        0.5727,
+        0.713
+      ]
+    },
+    "B1+E5, english": {
+      "accuracy": 0.812,
+      "macro_f1": 0.715,
+      "macro_f1_95": [
+        0.6275,
+        0.7746
+      ]
+    },
+    "gain of B1+E5 over E5, english, 95": [
+      0.0165,
+      0.1288
+    ],
+    "B1, french": {
+      "accuracy": 0.46,
+      "macro_f1": 0.3229,
+      "macro_f1_95": [
+        0.2683,
+        0.362
+      ]
+    },
+    "E5, french": {
+      "accuracy": 0.652,
+      "macro_f1": 0.5211,
+      "macro_f1_95": [
+        0.4498,
+        0.5741
+      ]
+    },
+    "B1+E5, french": {
+      "accuracy": 0.694,
+      "macro_f1": 0.5591,
+      "macro_f1_95": [
+        0.4941,
+        0.6079
+      ]
+    },
+    "gain of B1+E5 over E5, french, 95": [
+      -0.0111,
+      0.0799
+    ]
+  },
+  "language_detected_correctly": {
+    "english": 1.0,
+    "french": 1.0
+  }
+}

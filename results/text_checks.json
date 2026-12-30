@@ -1,0 +1,52 @@
+{
+  "privacy": {
+    "texts": 1000,
+    "hidden": {
+      "EMAIL": 1.0,
+      "PHONE": 0.998,
+      "CARD": 0.989,
+      "SSN": 0.998,
+      "IBAN": 1.0
+    },
+    "masks_in_texts_without_personal_data": 1
+  },
+  "language": {
+    "3 words": 0.935,
+    "5 words": 0.981,
+    "10 words": 0.989,
+    "20 words": 0.999
+  },
+  "names": {
+    "texts": 300,
+    "company_found": 0.8367
+  },
+  "urgency": {
+    "signals_vs_issue": {
+      "Fraud or theft": {
+        "complaints_with_this_issue": 267,
+        "flagged_among_them": 0.659,
+        "flagged_among_the_others": 0.272
+      },
+      "Risk of losing home or car": {
+        "complaints_with_this_issue": 177,
+        "flagged_among_them": 0.616,
+        "flagged_among_the_others": 0.021
+      },
+      "Legal action": {
+        "complaints_with_this_issue": 176,
+        "flagged_among_them": 0.369,
+        "flagged_among_the_others": 0.097
+      }
+    },
+    "levels": {
+      "Low": 0.52,
+      "Medium": 0.242,
+      "High": 0.238
+    }
+  },
+  "sentiment": {
+    "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+    "texts": 400,
+    "negative": 0.99
+  }
+}

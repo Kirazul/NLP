@@ -1,0 +1,147 @@
+{
+  "A_same_problem": {
+    "queries": 1000,
+    "searched": 22539,
+    "random": {
+      "precision_at_10": 0.0463,
+      "95": [
+        0.0413,
+        0.0511
+      ]
+    },
+    "BM25 (words)": {
+      "precision_at_10": 0.2594,
+      "95": [
+        0.2441,
+        0.275
+      ]
+    },
+    "E5 vectors (meaning)": {
+      "precision_at_10": 0.2882,
+      "95": [
+        0.2717,
+        0.3043
+      ]
+    },
+    "E5 - BM25, 95": [
+      0.0164,
+      0.0415
+    ]
+  },
+  "A2_short_questions": {
+    "queries": 946,
+    "french queries": 480,
+    "random": {
+      "same_product_at_10": 0.1712
+    },
+    "8 words, BM25 (words)": {
+      "same_product_at_10": 0.4608,
+      "median_length_found": 184
+    },
+    "8 words, E5, raw": {
+      "same_product_at_10": 0.327,
+      "median_length_found": 14
+    },
+    "8 words, E5, length removed": {
+      "same_product_at_10": 0.4256,
+      "median_length_found": 60
+    },
+    "15 words, BM25 (words)": {
+      "same_product_at_10": 0.5439,
+      "median_length_found": 211
+    },
+    "15 words, E5, raw": {
+      "same_product_at_10": 0.4498,
+      "median_length_found": 28
+    },
+    "15 words, E5, length removed": {
+      "same_product_at_10": 0.5128,
+      "median_length_found": 94
+    },
+    "30 words, BM25 (words)": {
+      "same_product_at_10": 0.5921,
+      "median_length_found": 247
+    },
+    "30 words, E5, raw": {
+      "same_product_at_10": 0.5737,
+      "median_length_found": 133
+    },
+    "30 words, E5, length removed": {
+      "same_product_at_10": 0.5857,
+      "median_length_found": 129
+    },
+    "french, random": {
+      "same_product_at_10": 0.1736
+    },
+    "french, 8 words, BM25 (words)": {
+      "same_product_at_10": 0.2779,
+      "median_length_found": 149
+    },
+    "french, 8 words, E5, raw": {
+      "same_product_at_10": 0.274,
+      "median_length_found": 12
+    },
+    "french, 8 words, E5, length removed": {
+      "same_product_at_10": 0.3465,
+      "median_length_found": 30
+    },
+    "french, 15 words, BM25 (words)": {
+      "same_product_at_10": 0.3162,
+      "median_length_found": 157
+    },
+    "french, 15 words, E5, raw": {
+      "same_product_at_10": 0.2998,
+      "median_length_found": 15
+    },
+    "french, 15 words, E5, length removed": {
+      "same_product_at_10": 0.3792,
+      "median_length_found": 23
+    },
+    "french, 30 words, BM25 (words)": {
+      "same_product_at_10": 0.3387,
+      "median_length_found": 169
+    },
+    "french, 30 words, E5, raw": {
+      "same_product_at_10": 0.451,
+      "median_length_found": 49
+    },
+    "french, 30 words, E5, length removed": {
+      "same_product_at_10": 0.4535,
+      "median_length_found": 41
+    }
+  },
+  "B_find_the_original": {
+    "queries": 500,
+    "searched": 6025,
+    "BM25 (words), english query": {
+      "recall_at_1": 0.992,
+      "recall_at_10": 1.0,
+      "mrr": 0.9955
+    },
+    "E5, raw, english query": {
+      "recall_at_1": 0.988,
+      "recall_at_10": 1.0,
+      "mrr": 0.9937
+    },
+    "E5 vectors (meaning), english query": {
+      "recall_at_1": 0.994,
+      "recall_at_10": 1.0,
+      "mrr": 0.997
+    },
+    "BM25 (words), french query": {
+      "recall_at_1": 0.502,
+      "recall_at_10": 0.742,
+      "mrr": 0.5896
+    },
+    "E5, raw, french query": {
+      "recall_at_1": 0.938,
+      "recall_at_10": 0.986,
+      "mrr": 0.9567
+    },
+    "E5 vectors (meaning), french query": {
+      "recall_at_1": 0.934,
+      "recall_at_10": 0.99,
+      "mrr": 0.9569
+    }
+  }
+}

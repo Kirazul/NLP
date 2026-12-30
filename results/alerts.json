@@ -1,0 +1,103 @@
+{
+  "weeks": 8,
+  "complaints": 28619,
+  "false_alerts_per_week": {
+    "+50 % vs last week": 8.928,
+    "ours (z-score on shares)": 0.04
+  },
+  "detection_rate": {
+    "+50 % vs last week": {
+      "+25%": 0.273,
+      "+50%": 0.338,
+      "+100%": 0.492,
+      "+200%": 0.792
+    },
+    "ours (z-score on shares)": {
+      "+25%": 0.03,
+      "+50%": 0.438,
+      "+100%": 0.993,
+      "+200%": 1.0
+    }
+  },
+  "trials_per_size": 400,
+  "cause_found_first": {
+    "most frequent company": 0.79,
+    "ours (over-represented)": 1.0,
+    "trials": 200
+  },
+  "false_company_alerts_per_week": 0.539,
+  "real_problem_alerts": [
+    {
+      "week": 7,
+      "group": "fdcpa, validation, collection",
+      "count": 94,
+      "expected": 57.3,
+      "z": 4.8
+    },
+    {
+      "week": 5,
+      "group": "inaccurate, accuracy, reported",
+      "count": 76,
+      "expected": 44.2,
+      "z": 4.7
+    }
+  ],
+  "real_company_alerts": [
+    {
+      "week": 7,
+      "group": "TClub Inc",
+      "count": 32,
+      "expected": 1.7,
+      "z": 18.5
+    },
+    {
+      "week": 4,
+      "group": "CL Holdings LLC",
+      "count": 95,
+      "expected": 38.3,
+      "z": 9.0
+    },
+    {
+      "week": 7,
+      "group": "Navient Solutions, LLC.",
+      "count": 12,
+      "expected": 2.5,
+      "z": 5.0
+    },
+    {
+      "week": 6,
+      "group": "Navient Solutions, LLC.",
+      "count": 11,
+      "expected": 2.2,
+      "z": 4.9
+    },
+    {
+      "week": 5,
+      "group": "Bilt Technologies, Inc.",
+      "count": 11,
+      "expected": 2.4,
+      "z": 4.7
+    },
+    {
+      "week": 7,
+      "group": "Maximus Federal Services, Inc.",
+      "count": 21,
+      "expected": 8.4,
+      "z": 4.1
+    },
+    {
+      "week": 4,
+      "group": "ROBINHOOD MARKETS INC.",
+      "count": 17,
+      "expected": 7.5,
+      "z": 3.3
+    },
+    {
+      "week": 6,
+      "group": "TD BANK US HOLDING COMPANY",
+      "count": 44,
+      "expected": 26.9,
+      "z": 3.2
+    }
+  ]
+}

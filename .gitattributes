@@ -1,0 +1,3 @@
+# Windows needs its own line endings in this file, on every computer
+*.cmd text eol=crlf
+*.pdf binary

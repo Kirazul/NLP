@@ -1,0 +1,500 @@
+{
+  "comparison": [
+    {
+      "k": 20,
+      "input": "TF-IDF + SVD",
+      "nmi": 0.318,
+      "nmi_std": 0.006,
+      "stability": 0.597
+    },
+    {
+      "k": 20,
+      "input": "E5 vectors",
+      "nmi": 0.277,
+      "nmi_std": 0.004,
+      "stability": 0.582
+    },
+    {
+      "k": 40,
+      "input": "TF-IDF + SVD",
+      "nmi": 0.324,
+      "nmi_std": 0.003,
+      "stability": 0.691
+    },
+    {
+      "k": 40,
+      "input": "E5 vectors",
+      "nmi": 0.295,
+      "nmi_std": 0.0,
+      "stability": 0.442
+    },
+    {
+      "k": 80,
+      "input": "TF-IDF + SVD",
+      "nmi": 0.323,
+      "nmi_std": 0.002,
+      "stability": 0.584
+    },
+    {
+      "k": 80,
+      "input": "E5 vectors",
+      "nmi": 0.312,
+      "nmi_std": 0.002,
+      "stability": 0.451
+    }
+  ],
+  "nmi_of_random_groups": 0.019,
+  "chosen_k": 40,
+  "short_text_joins_the_problem_of_the_original": {
+    "english": {
+      "E5 vectors": 0.656,
+      "TF-IDF + SVD": 0.724
+    },
+    "french": {
+      "E5 vectors": 0.436,
+      "TF-IDF + SVD": 0.268
+    }
+  },
+  "groups": [
+    {
+      "words": [
+        "money",
+        "people",
+        "dont",
+        "tell"
+      ],
+      "size": 1222,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.2
+    },
+    {
+      "words": [
+        "deposited",
+        "check",
+        "funds",
+        "bank"
+      ],
+      "size": 1097,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.46
+    },
+    {
+      "words": [
+        "debt",
+        "owe",
+        "displaying",
+        "owed"
+      ],
+      "size": 1091,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.4
+    },
+    {
+      "words": [
+        "access",
+        "locked",
+        "log",
+        "password"
+      ],
+      "size": 1002,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.27
+    },
+    {
+      "words": [
+        "calling",
+        "harassing",
+        "calls",
+        "stop"
+      ],
+      "size": 985,
+      "main_issue": "Communication tactics",
+      "main_issue_share": 0.31
+    },
+    {
+      "words": [
+        "card",
+        "gift",
+        "cards",
+        "citi"
+      ],
+      "size": 946,
+      "main_issue": "Problem with a purchase shown on your statement",
+      "main_issue_share": 0.17
+    },
+    {
+      "words": [
+        "transparency",
+        "closure",
+        "submitting",
+        "explanation"
+      ],
+      "size": 936,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.13
+    },
+    {
+      "words": [
+        "fcra",
+        "inaccurate",
+        "fair",
+        "reporting"
+      ],
+      "size": 923,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.25
+    },
+    {
+      "words": [
+        "loan",
+        "predatory",
+        "rate",
+        "lending"
+      ],
+      "size": 918,
+      "main_issue": "Trouble during payment process",
+      "main_issue_share": 0.11
+    },
+    {
+      "words": [
+        "vehicle",
+        "car",
+        "repossession",
+        "dealership"
+      ],
+      "size": 906,
+      "main_issue": "Repossession",
+      "main_issue_share": 0.3
+    },
+    {
+      "words": [
+        "collection",
+        "debt",
+        "validation",
+        "reporting"
+      ],
+      "size": 903,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.5
+    },
+    {
+      "words": [
+        "got",
+        "dollars",
+        "garnished",
+        "saying"
+      ],
+      "size": 894,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.17
+    },
+    {
+      "words": [
+        "theft",
+        "identity",
+        "victim",
+        "report"
+      ],
+      "size": 884,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.33
+    },
+    {
+      "words": [
+        "app",
+        "cash",
+        "cashapp",
+        "apps"
+      ],
+      "size": 876,
+      "main_issue": "Fraud or scam",
+      "main_issue_share": 0.16
+    },
+    {
+      "words": [
+        "fee",
+        "charged",
+        "balance",
+        "fees"
+      ],
+      "size": 844,
+      "main_issue": "Fees or interest",
+      "main_issue_share": 0.3
+    },
+    {
+      "words": [
+        "card",
+        "email",
+        "online",
+        "receive"
+      ],
+      "size": 837,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.1
+    },
+    {
+      "words": [
+        "fcra",
+        "inaccurate",
+        "furnisher",
+        "accuracy"
+      ],
+      "size": 798,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.29
+    },
+    {
+      "words": [
+        "fdcpa",
+        "validation",
+        "collection",
+        "fcra"
+      ],
+      "size": 796,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.41
+    },
+    {
+      "words": [
+        "unauthorized",
+        "transactions",
+        "authorize",
+        "regulation"
+      ],
+      "size": 795,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.34
+    },
+    {
+      "words": [
+        "servicing",
+        "property",
+        "loan",
+        "lender"
+      ],
+      "size": 783,
+      "main_issue": "Trouble during payment process",
+      "main_issue_share": 0.1
+    },
+    {
+      "words": [
+        "chase",
+        "jpmorgan",
+        "sapphire",
+        "branch"
+      ],
+      "size": 773,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.27
+    },
+    {
+      "words": [
+        "police",
+        "fraud",
+        "stolen",
+        "money"
+      ],
+      "size": 769,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.24
+    },
+    {
+      "words": [
+        "collection",
+        "validation",
+        "fdcpa",
+        "alleged"
+      ],
+      "size": 766,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.39
+    },
+    {
+      "words": [
+        "mortgage",
+        "loan",
+        "home",
+        "modification"
+      ],
+      "size": 762,
+      "main_issue": "Trouble during payment process",
+      "main_issue_share": 0.25
+    },
+    {
+      "words": [
+        "merchant",
+        "delivered",
+        "item",
+        "refund"
+      ],
+      "size": 760,
+      "main_issue": "Problem with a purchase shown on your statement",
+      "main_issue_share": 0.51
+    },
+    {
+      "words": [
+        "inaccurate",
+        "accuracy",
+        "reported",
+        "delinquency"
+      ],
+      "size": 719,
+      "main_issue": "Incorrect information on your report",
+      "main_issue_share": 0.37
+    },
+    {
+      "words": [
+        "funds",
+        "transfer",
+        "trace",
+        "bank"
+      ],
+      "size": 700,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.27
+    },
+    {
+      "words": [
+        "merchant",
+        "charge",
+        "dispute",
+        "billing"
+      ],
+      "size": 700,
+      "main_issue": "Problem with a purchase shown on your statement",
+      "main_issue_share": 0.54
+    },
+    {
+      "words": [
+        "cease",
+        "pursuant",
+        "referenced",
+        "validation"
+      ],
+      "size": 695,
+      "main_issue": "False statements or representation",
+      "main_issue_share": 0.4
+    },
+    {
+      "words": [
+        "fargo",
+        "wells",
+        "branch",
+        "checking"
+      ],
+      "size": 656,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.34
+    },
+    {
+      "words": [
+        "paypal",
+        "limitation",
+        "permanently",
+        "seller"
+      ],
+      "size": 620,
+      "main_issue": "Unauthorized transactions or other transaction problem",
+      "main_issue_share": 0.2
+    },
+    {
+      "words": [
+        "chime",
+        "denied",
+        "police",
+        "money"
+      ],
+      "size": 589,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.34
+    },
+    {
+      "words": [
+        "america",
+        "bank",
+        "boa",
+        "bofa"
+      ],
+      "size": 588,
+      "main_issue": "Managing an account",
+      "main_issue_share": 0.32
+    },
+    {
+      "words": [
+        "mortgage",
+        "mitigation",
+        "foreclosure",
+        "servicing"
+      ],
+      "size": 527,
+      "main_issue": "Struggling to pay mortgage",
+      "main_issue_share": 0.38
+    },
+    {
+      "words": [
+        "synchrony",
+        "carecredit",
+        "promotional",
+        "bank"
+      ],
+      "size": 463,
+      "main_issue": "Fees or interest",
+      "main_issue_share": 0.23
+    },
+    {
+      "words": [
+        "student",
+        "loans",
+        "nelnet",
+        "education"
+      ],
+      "size": 459,
+      "main_issue": "Dealing with your lender or servicer",
+      "main_issue_share": 0.44
+    },
+    {
+      "words": [
+        "fdcpa",
+        "practices",
+        "cease",
+        "prohibits"
+      ],
+      "size": 453,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.22
+    },
+    {
+      "words": [
+        "escrow",
+        "mortgage",
+        "taxes",
+        "insurance"
+      ],
+      "size": 446,
+      "main_issue": "Trouble during payment process",
+      "main_issue_share": 0.8
+    },
+    {
+      "words": [
+        "research",
+        "falsely",
+        "code",
+        "collector"
+      ],
+      "size": 414,
+      "main_issue": "Attempts to collect debt not owed",
+      "main_issue_share": 0.93
+    },
+    {
+      "words": [
+        "mohela",
+        "student",
+        "loans",
+        "forgiveness"
+      ],
+      "size": 315,
+      "main_issue": "Dealing with your lender or servicer",
+      "main_issue_share": 0.74
+    }
+  ]
+}
