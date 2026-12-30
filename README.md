@@ -24,7 +24,7 @@ Then open <http://127.0.0.1:8000>. The first start takes about 20 seconds. Stop 
 
 You need Windows, macOS or Linux, 8 GB of memory, 4 GB of disk and [uv](https://docs.astral.sh/uv/) (it installs the right Python by itself).
 
-1. Download `data-and-models.zip` from the [release](https://github.com/Kirazul/NLP/releases/latest) and extract it in this folder, so that `data/app.db` and `models/category.joblib` exist.
+1. Download `1-application.zip` from the [release](https://github.com/Kirazul/NLP/releases/latest) and extract it in this folder, so that `data/app.db` and `models/category.joblib` exist.
 2. Install the libraries:
 
 ```powershell
@@ -37,7 +37,7 @@ The interface is already built in `web/dist`. To change it you need Node.js 24 a
 
 ## Data
 
-The large files are in the release, not in the repository. The CFPB export is `data/raw/CCDB_Export_15_January_2026_through_February_2026.zip`; the commands below rebuild everything from it. It comes from <https://www.consumerfinance.gov/data-research/consumer-complaints/>. Since August 2026 the CFPB no longer publishes the texts, so keep this file. Details in [docs/data_card.md](docs/data_card.md).
+The large files are in the release, not in the repository. `1-application.zip` is enough to run the application; to run the experiments again, also extract `2-original-data.zip` and `3-experiments.zip` here. The CFPB export is `data/raw/CCDB_Export_15_January_2026_through_February_2026.zip`; the commands below rebuild everything from it. It comes from <https://www.consumerfinance.gov/data-research/consumer-complaints/>. Since August 2026 the CFPB no longer publishes the texts, so keep this file. Details in [docs/data_card.md](docs/data_card.md).
 
 ## Reproduce every number
 
